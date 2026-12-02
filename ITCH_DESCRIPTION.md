@@ -1,3 +1,5 @@
+<!-- Page copy approved by the user December 2, 2026 ("Approve both drafts"). Paste from the Latest version line down; add the line saying an AI agent updated the page when it is pasted. -->
+
 **Latest version:** https://playdeezgames.github.io/KordanorsCatacomb/
 
 # Larrikin of SPLORR!! ][ - Kordanor's Catacomb

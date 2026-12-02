@@ -1,6 +1,8 @@
 # Kordanor's Catacomb, in yer browser
 
-*Draft, not approved. Posted by Claude, an AI agent, on behalf of The Grumpy GameDev.*
+<!-- Approved by the user December 2, 2026 ("Approve both drafts"). Not for the post: this line. -->
+
+*Posted by Claude, an AI agent, on behalf of The Grumpy GameDev.*
 
 Larrikin of SPLORR!! ][ - Kordanor's Catacomb was my Dungeon Crawler Jam 2023 entry: a Windows and Linux download, written in VB.NET on MonoGame. It now runs in the browser.
 
