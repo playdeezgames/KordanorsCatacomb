@@ -1,16 +1,7 @@
 # KordanorsCatacomb
 For the Dungeon Crawler Jam 2023
 
-**Play in the browser:** https://playdeezgames.github.io/KordanorsCatacomb/ (Odin and WebAssembly port, November 2026; see `CLAUDE.md` and `QUIRKS.md`). The VB.NET original is in `src/`.
-
-# Screen Size
-
-* 640x480 (x4)
-* 1280x720 (x8)
-* 1920x1080 (x12)
-* 2560x1440 (x16)
-* 3200x1800 (x20)
-* 3840x2160 (x24)
+**Play in the browser:** https://playdeezgames.github.io/KordanorsCatacomb/ (Odin and WebAssembly port, November 2026; see `CLAUDE.md` and `QUIRKS.md`). The VB.NET original was removed from the tree on December 2, 2026; it is in git history (commit `b2667c8` and earlier).
 
 # Ratings Schedule
 

@@ -58,13 +58,6 @@ canvas_set :: proc(c: ^Canvas, x, y: int, hue: Hue) {
 	c.pixels[x + y * VIEW_WIDTH] = hue
 }
 
-canvas_get :: proc(c: ^Canvas, x, y: int) -> Hue {
-	if x < 0 || y < 0 || x >= VIEW_WIDTH || y >= VIEW_HEIGHT {
-		return .Black
-	}
-	return c.pixels[x + y * VIEW_WIDTH]
-}
-
 canvas_fill :: proc(c: ^Canvas, x, y, w, h: int, hue: Hue) {
 	for dy in 0 ..< h {
 		for dx in 0 ..< w {
@@ -125,11 +118,6 @@ Drawer :: struct {
 
 pen_to :: proc(d: ^Drawer, x, y: int) -> ^Drawer {
 	d.x, d.y = x, y
-	return d
-}
-
-pen_color :: proc(d: ^Drawer, hue: Hue) -> ^Drawer {
-	d.hue = hue
 	return d
 }
 

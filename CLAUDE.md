@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## State of the repo
 
-"Larrikin of SPLORR!! ][ - Kordanor's Catacomb" (Dungeon Crawler Jam 2023, April 2023) was a VB.NET / MonoGame first-person maze crawl. **It now has an Odin / `js_wasm32` port in `odin/`, `web/` and `tools/`, which is the live code** (ported November 25, 2026). `src/` is the original VB.NET, kept as the **reference** for the rules and the look; do not extend it. `pub-linux/` and `pub-windows/` are the old committed native builds; leave them. Do not describe the game's deliberate design (the "Dew a Lit Tea" pun, a hundred Blobs, dice that only count on a six) as a problem. `QUIRKS.md` lists what was kept and what changed.
+"Larrikin of SPLORR!! ][ - Kordanor's Catacomb" (Dungeon Crawler Jam 2023, April 2023) was a VB.NET / MonoGame first-person maze crawl. **It now has an Odin / `js_wasm32` port in `odin/`, `web/` and `tools/`, which is the live code** (ported November 25, 2026). The VB.NET original (`src/`), the old committed native builds (`pub-linux/`, `pub-windows/`), the 2023 screenshots (`ss/`) and unused 2023 assets were removed on December 2, 2026 (the user's "clean out any dead code and files that are no longer needed"); they are in git history: `git show b2667c8:src/...` (the last commit that has them). Do not bring them back. Do not describe the game's deliberate design (the "Dew a Lit Tea" pun, a hundred Blobs, dice that only count on a six) as a problem. `QUIRKS.md` lists what was kept and what changed.
 
 The user's knowledge base is the BOK at `/home/yermom/git/bok-of-splorr/splorr` (read `Home.md` first; this game's note is `Games/Kordanor's Catacomb.md`). Relevant notes: `Tech/Odin wasm recipe.md`, `Tech/Release standard.md`, `Tech/Shipping to itch.io.md`, `Tech/GitHub Pages.md`, `Tech/LootLocker.md`, `Gotchas.md`. The port follows the Tits UUp port (`/home/yermom/git/tits-up`), which used the same AOS.UI framework.
 
@@ -32,4 +32,4 @@ Packages are imported with `-collection:kc=odin`. The scripts pass `-vet-shadowi
 
 ## Shipping (itch.io)
 
-Page `thegrumpygamedev/kordanors-catacomb` (public, jam entry; old `windows` and `linux` channels). The browser build goes to a new `html` channel; on ship day the old downloads come off in the dashboard and the embed is "Click to launch in fullscreen". Release layout: `ITCH_DESCRIPTION.md`, `assets/cover.png`, `assets/screenshots/`, `devlog/YYYYMMDD/devlog.md`, `tools/ship.sh`, `shippit.sh`. The old `ss/` folder holds the 2023 screenshots.
+Page `thegrumpygamedev/kordanors-catacomb` (public, jam entry; old `windows` and `linux` channels). The browser build goes to a new `html` channel; on ship day the old downloads come off in the dashboard and the embed is "Click to launch in fullscreen". Release layout: `ITCH_DESCRIPTION.md`, `assets/cover.png`, `assets/screenshots/`, `devlog/YYYYMMDD/devlog.md`, `tools/ship.sh`, `shippit.sh`.
